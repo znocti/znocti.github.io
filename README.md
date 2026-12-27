@@ -1,1 +1,0 @@
-# znocti.github.io
